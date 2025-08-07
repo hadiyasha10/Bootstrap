@@ -1,0 +1,15 @@
+ { 
+  margin: 0px;
+  padding: 0px;
+ }
+.btn{
+    background: #4CAF4F;
+    border: none;
+}
+span{
+    color: #4CAF4F;
+}
+.nav-link{
+    display: flex;
+    justify-content: end;
+}
